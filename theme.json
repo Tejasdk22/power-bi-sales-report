@@ -1,0 +1,7 @@
+{
+  "name": "Portfolio Report Theme",
+  "dataColors": ["#62D6FF", "#7EE6C5", "#A9C7FF", "#F6F9FF", "#B9C6D8"],
+  "background": "#0F1F3A",
+  "foreground": "#F6F9FF",
+  "tableAccent": "#62D6FF"
+}

@@ -1,0 +1,23 @@
+Total Net Sales =
+SUM ( fact_orders[net_sales] )
+
+Total Gross Sales =
+SUM ( fact_orders[gross_sales] )
+
+Total Discount =
+SUM ( fact_orders[discount_amount] )
+
+Total Orders =
+DISTINCTCOUNT ( fact_orders[order_id] )
+
+Total Units =
+SUM ( fact_orders[quantity] )
+
+Average Order Value =
+DIVIDE ( [Total Net Sales], [Total Orders] )
+
+Discount Rate =
+DIVIDE ( [Total Discount], [Total Gross Sales] )
+
+Net Sales Per Unit =
+DIVIDE ( [Total Net Sales], [Total Units] )
